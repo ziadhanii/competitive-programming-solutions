@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="A_Say Hello/A_Say Hello.csproj" />
+  <Project Path="B _Basic Data Types/B _Basic Data Types.csproj" />
+  <Project Path="C_Simple Calculator/C_Simple Calculator.csproj" />
+</Solution>

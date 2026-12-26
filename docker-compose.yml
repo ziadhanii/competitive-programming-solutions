@@ -1,0 +1,10 @@
+# A solution reads from stdin and writes to stdout, so there is no stack to bring up:
+#   PROBLEM="LeetCode/Arrays/Plus One/Plus One.csproj" docker compose run --rm solution
+services:
+  solution:
+    build:
+      context: .
+      args:
+        PROJECT: ${PROBLEM:-Codeforces/A_Say Hello/A_Say Hello.csproj}
+    stdin_open: true
+    tty: true
